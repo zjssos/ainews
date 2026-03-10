@@ -1,0 +1,2 @@
+# ainews
+github pages demo
